@@ -1,4 +1,4 @@
-# Diagram or Visualization
+# Diagram
 System Dataflow Diagram
 Below is the structural flow diagram for transaction handling, validation, and graph updating within the BroBank ADT:
 
