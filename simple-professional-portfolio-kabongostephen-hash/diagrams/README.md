@@ -1,20 +1,27 @@
 # Diagram or Visualization
+System Dataflow Diagram
+Below is the structural flow diagram for transaction handling, validation, and graph updating within the BroBank ADT:
 
-Add at least one diagram that helps a reviewer understand your code. Good choices include:
-
-- BroBank module or function diagram
-- finite-state-machine diagram
-- memory or pointer diagram
-- abstract-data-type interface
-- queue or stack trace
-- BFS or DFS flow
-
-Use a readable PNG, JPG, PDF, or SVG and a descriptive filename such as `brobank-module-diagram.png`.
 
 ## Diagram Explanation
+---
 
-[Name the diagram, explain what it shows, and describe how it connects to your implementation.]
+
+The diagram illustrates the strict isolation of state changes within BroBank:
+
+Transactions must pass through the FIFO Pending Queue.
+
+Validation checks for negative amounts, invalid account IDs, and overdrafts before any balance modification occurs.
+
+Only validated transactions proceed to modify balances, push to the Undo Stack, and add edges to the Adjacency Graph.
+
+Unreachable graph nodes or empty queues fail safely without state corruption.
+
+
+
 
 ## Diagram Link
+markdown
+     ![BroBank Architecture](BroBank_arch_Png.png)
+     
 
-[Replace this line with a Markdown link or embedded image using the exact filename.]

@@ -1,52 +1,50 @@
-[![Open in Visual Studio Code](https://classroom.github.com/assets/open-in-vscode-2e0aaae1b6195c2367325f4f02e2d04e9abb55f0b24a779b69b11b9e10269abc.svg)](https://classroom.github.com/online_ide?assignment_repo_id=24295868&assignment_repo_type=AssignmentRepo)
+
 # C Programming Portfolio
+## Stephen Kabongo
 
-> This repository is a starter structure. Create your own copy and replace all bracketed prompts with your own writing and work. See [GETTING_STARTED.md](GETTING_STARTED.md) for step-by-step instructions.
+Electrical Engineering · Stony Brook · 2028
 
-## [Your Name]
-
-[Major or program] · [University] · [Expected graduation date]
-
-[LinkedIn](https://www.linkedin.com/) · [Email](mailto:your.email@example.com) · [GitHub profile](https://github.com/your-username)
+[LinkedIn](https://www.linkedin.com/in/stephen-kabongo-307933308) · [Email](mailto:Kabongostephen@gmail.com) · [GitHub profile](https://github.com/kabongostephen-hash (kabongostephen-hash))
 
 ## About Me
 
-[Write 2–3 sentences about your interests, career goals, and the kind of opportunities you are seeking.]
+I'm an electrical egineering major at stony brook university, my interests are in RF design and hardware architecture.
 
 ## Technical Skills
 
-- **Languages:** C, [other languages]
-- **Tools:** Git, GitHub, GCC, [other tools]
-- **Concepts:** Data structures, pointers, file processing, testing, debugging, [other strengths]
+- **Languages:** C, Assembley, Python
+- **Tools:** Git, GitHub, GCC, Pspsice, Kicad, 
+- **Concepts:** Data structures, pointers, file processing, testing, debugging, circuit design and anlysis
 
-Only list skills you can discuss confidently in an interview.
+
 
 ## Featured Projects
 
-### 1. [Early Program Name]
+### 1. q4_control_int.c
 
-[Describe the problem and what your program does in 1–2 sentences.]
+This program provides an interactive terminal interface for low-level 32-bit register manipulation. It allows setting, clearing, flipping, and viewing specific bits within an unsigned integer without modifying adjacent bits.
 
-- **Skills demonstrated:** [loops, functions, input validation, etc.]
+- **Skills demonstrated:** loops, functions, input validation, bitwise manipulation (`|`, `&`, `^`, `~`, `<<`).
 - **Source and details:** [`01-early-program/`](01-early-program/)
 
-### 2. [Mid-Course Program Name]
+### 2. exercise7.c
 
-[Describe the program and why it represents your growth as a programmer.]
+This program demonstrates C memory management, pointer arithmetic, pass-by-reference vs pass-by-value semantics, and dynamic heap allocation using `malloc` and `free`.
 
-- **Skills demonstrated:** [arrays, pointers, files, modular design, etc.]
+- **Skills demonstrated:** Pointers, array traversal, dynamic memory allocation, memory safety.
 - **Source and details:** [`02-midcourse-program/`](02-midcourse-program/)
 
 ### 3. BroBank
 
-[Give a short, employer-friendly description of your completed banking application and its strongest features.]
+BroBank is an integrated banking transaction processing engine. Incoming financial requests wait in a FIFO circular queue, successful transactions update account balances and log onto a LIFO undo stack, and inter-account transfers record directed edges on an adjacency matrix graph capable of BFS shortest-path calculation and DFS reachability searching.
 
-- **Skills demonstrated:** [abstract data types, queues, stacks, persistence, testing, etc.]
+- **Skills demonstrated:** Abstract data types, queues, stacks, persistence, testing, Graph tracing, FSM's
 - **Source and details:** [`03-brobank/`](03-brobank/)
 
 ## What I Learned
 
-[In 3–5 sentences, describe your growth in C programming. Mention one challenge you overcame and one skill you want to develop next.]
+Over the course of this program, I've learned code more intuitively. When I started this course, I didn't have a normal mode to attack problems in C, even though I had coded projects in other languages before. I knew pieces of it, but couldn't sit down and really wrangle a problem. I believe after 6 weeks of ESE 124, I am better equipped to write robust memory-safe C code and architect systems efficiently. 
+
 
 ## Repository Guide
 
@@ -59,13 +57,9 @@ Each project folder contains:
 - a brief explanation of design choices and testing.
 
 ## Acknowledgments
+- Cppreference.com
+- CPlusPlus.com
+- W3Schools
+- *Algorithms in C++* by Robert Sedgewick
 
-[Credit permitted collaborators, references, libraries, and AI tools according to course policy. Write “None” if not applicable.]
 
-## Before Sharing
-
-- [ ] Replace all bracketed prompts and example links.
-- [ ] Confirm every project compiles and runs.
-- [ ] Remove executables, passwords, API keys, and unnecessary personal information.
-- [ ] Check spelling, filenames, and links.
-- [ ] Make the repository public only when you are comfortable sharing its contents.

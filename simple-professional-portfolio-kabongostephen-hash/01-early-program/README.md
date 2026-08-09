@@ -1,4 +1,4 @@
-# [Early Program Name]
+# q4_control_int.c
 
 ## Overview
 
@@ -24,6 +24,8 @@ gcc -std=c11 -Wall -Wextra -Wpedantic q4_control_int.c -o bit_control
 
 
 
+
+
 ## Example
 
 Initial setup. Enter starting hex value: 0x00
@@ -36,5 +38,5 @@ Current Value (Hex): 0x00000008
 
 
 ## What I Learned
+I looked up Switch behavior for this exercise in specific, since it seemed a better arlternative than a string of if statements. 
 
-[Briefly describe one challenge, design choice, or bug you fixed.]
